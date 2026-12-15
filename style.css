@@ -1,0 +1,6 @@
+.cards { display: grid; gap: 10px; padding: 0; list-style: none; }
+.card { display: flex; align-items: center; gap: 10px; padding: 12px 16px; background: #161b22; border-radius: 12px; }
+.card__title { flex: 1; overflow-wrap: anywhere; }
+.card button { background: #30363d; }
+#add { display: flex; gap: 10px; }
+#add input { flex: 1; min-width: 0; }
